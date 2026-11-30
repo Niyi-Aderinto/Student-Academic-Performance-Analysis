@@ -188,7 +188,6 @@ Student-Academic-Performance-Analysis/
 └── README.md
 ```
 
-*The filenames above are suggested examples; replace them with the actual filenames in your repository.*
 
 ## 📈 Project Outcomes
 
