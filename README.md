@@ -1,6 +1,6 @@
 # 🎓 Student Academic Performance Analysis
 
-<img width="450" height="200" alt="2315_11_3_2026_11_0_31_4_EXAM4" src="https://github.com/user-attachments/assets/d0026a42-ebdd-4cc6-a682-dd208c511c49" />
+<img width="480" height="200" alt="2315_11_3_2026_11_0_31_4_EXAM4" src="https://github.com/user-attachments/assets/d0026a42-ebdd-4cc6-a682-dd208c511c49" />
 
 ![Project Status](https://img.shields.io/badge/Project-Completed-success)
 ![Excel](https://img.shields.io/badge/Tool-Microsoft%20Excel-green)
